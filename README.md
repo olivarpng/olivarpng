@@ -3,10 +3,6 @@
 ### Desenvolvedor de Sistemas • TI • Suporte • Desenvolvimento Web
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Olá%2C+eu+sou+Olivar+Neto!+%F0%9F%91%8B;Desenvolvedor+de+Sistemas+%F0%9F%92%BB;Profissional+de+TI+%F0%9F%9B%A0%EF%B8%8F;Sempre+aprendendo+e+construindo+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
-
-<p align="center">
   <a href="https://github.com/olivarpng">
     <img src="https://img.shields.io/badge/GitHub-olivarpng-181717?style=for-the-badge&logo=github" />
   </a>
