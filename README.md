@@ -63,7 +63,7 @@ Também tenho experiência trabalhando com problemas reais de ambiente corporati
 ### 💻 Desenvolvimento
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,mysql,html,css,js,react,nodejs,cs,dart,flutter" />
+  <img src="https://skillicons.dev/icons?i=php,mysql,html,css,js,react,nodejs,cs" />
 </p>
 
 * PHP
@@ -74,8 +74,6 @@ Também tenho experiência trabalhando com problemas reais de ambiente corporati
 * React Native
 * Node.js
 * C#
-* Dart
-* Flutter
 
 ### 🖥️ Sistemas & Infraestrutura
 
@@ -367,7 +365,7 @@ Também tenho interesse em oportunidades onde eu possa unir **desenvolvimento + 
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=php,mysql,html,css,js,nodejs,react,cs,dart,flutter,git,github,windows,linux,vscode,firebase,arduino" />
+<img src="https://skillicons.dev/icons?i=php,mysql,html,css,js,nodejs,react,cs,git,github,windows,linux,vscode,firebase,arduino" />
 
 </p>
 
