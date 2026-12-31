@@ -347,20 +347,6 @@ Também tenho interesse em oportunidades onde eu possa unir **desenvolvimento + 
 
 ---
 
-# 📊 Atualmente
-
-```text
-💻 Desenvolvimento      █████████░░  Evoluindo
-🛠️ Suporte / TI         ██████████░  Experiência prática
-🗄️ Banco de Dados       ████████░░░  Evoluindo
-🌐 Web                   ████████░░░  Evoluindo
-📱 Mobile                ██████░░░░░  Estudando
-☁️ Cloud                 ████░░░░░░░  Estudando
-🏗️ Arquitetura           █████░░░░░░  Aprendendo
-```
-
----
-
 # 🧰 Stack atual
 
 <p align="center">
