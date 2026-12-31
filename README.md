@@ -224,40 +224,6 @@ com foco em uma dashboard simples e objetiva.
 
 ---
 
-# 🧠 Como gosto de desenvolver
-
-Não sou muito fã de complicar uma solução que pode ser simples.
-
-Meu foco costuma ser:
-
-```text
-Problema
-   ↓
-Entender o problema
-   ↓
-Encontrar uma solução
-   ↓
-Implementar
-   ↓
-Testar
-   ↓
-Corrigir
-   ↓
-Melhorar
-```
-
-Prefiro sistemas que sejam:
-
-* ✅ Simples
-* ✅ Funcionais
-* ✅ Fáceis de entender
-* ✅ Fáceis de manter
-* ✅ Baseados em problemas reais
-
-E, principalmente, gosto de aprender **resolvendo problemas reais**, porque é onde a teoria começa a fazer sentido.
-
----
-
 # 🖥️ TI + Desenvolvimento
 
 Uma das coisas que mais gosto na área é justamente estar entre os dois mundos.
